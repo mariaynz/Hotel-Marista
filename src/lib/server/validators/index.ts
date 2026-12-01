@@ -52,7 +52,7 @@ export function validarRegistroHuesped(datos: {
 	} else if (!REGEX_CORREO.test(datos.correo.trim())) {
 		errores.correo = 'Ingresa un correo electrónico válido.';
 	}
-	if (!datos.telefono.trim() || datos.telefono.trim().length < 8) {
+	if (datos.telefono.replace(/\D/g, '').length < 8) {
 		errores.telefono = 'Ingresa un teléfono de contacto válido (mínimo 8 dígitos).';
 	}
 	if (!datos.contrasena || datos.contrasena.length < 8) {
