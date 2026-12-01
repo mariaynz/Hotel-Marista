@@ -3,6 +3,7 @@
 Sistema web responsivo para la gestión de reservaciones, disponibilidad de habitaciones, registro de huéspedes y operación diaria (check-in, check-out, consumos y estado de habitaciones) de un hotel.
 
  **Demo en línea:** https://hotel-marista.vercel.app
+ 
  **Documentación:** [Inventario de wireframes](docs/INVENTARIO_WIREFRAMES.md)
 
 ## Requisitos previos
