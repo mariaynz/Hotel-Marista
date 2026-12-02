@@ -82,3 +82,7 @@ npm install
 5. **Tarifa congelada:** cada reserva guarda la tarifa por noche del momento en que se creó. Cambiar la tarifa de la habitación después, o reasignar habitación en el check-in, no modifica el precio acordado.
 6. **Reservas presenciales:** si el correo del huésped ya tiene cuenta, la reserva se liga a ella y aparece en "Mis reservas".
 7. **Zona horaria:** "hoy" se calcula con la hora de Mérida (`America/Merida`), sin importar la zona del servidor.
+
+8. ##Contribuciones
+9. Dilan Queb Olmedo: Realice el reporte general que incluye ambas evaluaciones de Lighthouse y Zap, las cuales nos sugirieron las areas de mejores mencionadas en nuestra exposición.
+    
